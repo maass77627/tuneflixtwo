@@ -60,8 +60,40 @@ video {
   height: 200px;
 }
 
-#heading-wrap {
-  display: flex;
-  align-items: left;
+.heading-wrap {
+  text-align: left;
+  width: 100%;
   
+}
+
+.form {
+display: flex;
+flex-direction: column;
+}
+
+.loginform {
+ 
+width: 300px;
+height: 200px;
+background-color: red;
+border-radius: 25px;
+padding: 20px;
+
+}
+
+.genres {
+  display: flex;
+}
+
+.genre {
+  background-color: grey;
+  border-style: solid;
+  /* border-color: red; */
+  width: 100%;
+  height: auto;
+  border-radius: 25px;
+}
+
+.genre:hover {
+ transform: translateY(-4);
 }

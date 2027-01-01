@@ -1,1 +1,22 @@
-{}
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "kelly",
+      "password": "test123",
+      "favorites": [],
+      "recentlyWatched": [],
+      "savedVideos": []
+    },
+    {
+      "id": "87f1",
+      "username": "Fred",
+      "password": "fred1234"
+    },
+    {
+      "id": "9a23",
+      "username": "Fred",
+      "password": "fred1234"
+    }
+  ]
+}

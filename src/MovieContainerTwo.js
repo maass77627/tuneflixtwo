@@ -5,7 +5,10 @@ function MovieContainerTwo({musicVideos}) {
 
     return (
         <>
-        <h2>Continue Watching</h2>
+        <div className="heading-wrap">
+<h2>Continue Watching</h2>
+</div>
+        
 <div className="movie-container-two">
 
 {musicVideos[0]?.map((video) => 
